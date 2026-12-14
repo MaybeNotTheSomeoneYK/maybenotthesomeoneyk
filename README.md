@@ -4,8 +4,6 @@ It's me, Note, aka Thanawat C. on chess.com
 
 I make Roblox tools and games
 
-I also play chess
-
 ## Who am i?
 
 Name: Thanawat C. (Note)
