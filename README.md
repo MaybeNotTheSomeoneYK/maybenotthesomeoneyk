@@ -25,6 +25,7 @@ Aka(s):
 - F4KE_N0TE
 - Scriptr
 - Scriptr's Admin Foundation
+- Dashie
 
 ## Current interests
 
