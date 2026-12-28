@@ -38,3 +38,4 @@ Aka(s):
 
 - [MNTSYKScripts](https://github.com/MaybeNotTheSomeoneYK/MNTSYKScripts)
 - [Scriptrs Admin](https://github.com/MaybeNotTheSomeoneYK/ScriptrsAdmin)
+- [Note's cool fanpage](https://maybenotthesomeoneyk.github.io)
